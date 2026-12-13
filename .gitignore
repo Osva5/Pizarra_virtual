@@ -1,0 +1,21 @@
+# Configuración de VS Code (no se sube al repositorio)
+.vscode/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Temporales
+*.log
+*.tmp
+~$*
